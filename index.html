@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lakshmi Srinivas Convention Hall</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hind:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fcf8f3;--soft:#f5ece4;--card:#fffdfb;--ink:#2a181b;--mute:#6b5356;--brand:#6b1426;--brand-deep:#430a16;--on-brand:#fdf8f2;--gold:#e5a93c;--gold-soft:rgba(229,169,60,.16);--line:#e5d6cc;--field:#fffdfb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#170d10;--soft:#211317;--card:#241519;--ink:#f5ece6;--mute:#bfa9ab;--brand:#591121;--brand-deep:#360711;--on-brand:#fdf8f2;--line:#3f262c;--field:#1b0f12}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#170d10;--soft:#211317;--card:#241519;--ink:#f5ece6;--mute:#bfa9ab;--brand:#591121;--brand-deep:#360711;--on-brand:#fdf8f2;--line:#3f262c;--field:#1b0f12}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Hind,system-ui,sans-serif;transition:background-color .25s ease,color .25s ease}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:relative;overflow:hidden;background:#1c1917;color:var(--on-brand);border-bottom:3px solid var(--gold)}
+header::before{content:"";position:absolute;inset:-8px;z-index:0;pointer-events:none;background:url("hall-bg.jpg") center 42%/cover no-repeat;filter:blur(3px)}
+header::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(18,16,14,.32) 0%,rgba(18,16,14,.48) 100%)}
+header .wrap{position:relative;z-index:2}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+nav b{font-family:Cinzel,Fraunces,Georgia,serif;font-weight:700;color:#f6c445;font-size:clamp(20px,2.6vw,29px);line-height:1.15;letter-spacing:.03em;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav-link{color:var(--on-brand);text-decoration:none;font-weight:500;font-size:15px;padding:6px 10px;border-radius:6px;transition:background-color .2s ease}
+.nav-link:hover{background:rgba(255,255,255,.12)}
+.theme-btn{background:rgba(18,16,14,.4);color:var(--on-brand);border:1px solid rgba(255,255,255,.32);border-radius:6px;padding:7px 11px;font:500 14px Hind,sans-serif;cursor:pointer;backdrop-filter:blur(4px);transition:background-color .2s ease}
+.theme-btn:hover{background:rgba(18,16,14,.6)}
+nav a.btn{background:var(--gold);color:#241100;text-decoration:none;padding:8px 16px;border-radius:6px;font-weight:600;white-space:nowrap;transition:filter .2s ease,transform .2s ease}
+nav a.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;margin-bottom:14px;border-radius:999px;background:rgba(18,16,14,.48);border:1px solid rgba(229,169,60,.55);color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;backdrop-filter:blur(4px)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;padding:24px 0 42px;align-items:center}
+.hero h1{font-size:clamp(36px,5.5vw,58px);font-weight:700;letter-spacing:-.01em;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.hero p{max-width:46ch;font-size:19px;font-weight:500;opacity:.96;margin:14px 0 0;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:24px;border-top:1px solid rgba(255,255,255,.28)}
+.facts div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.28);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid rgba(255,255,255,.28)}
+.facts div:nth-child(even){padding-left:20px}
+.facts strong{display:block;font:700 32px/1 Fraunces,serif;color:var(--gold)}
+.facts span{font-size:15px;opacity:.95}
+.card{background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:20px;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.card h2{font-size:24px;margin-bottom:14px}
+label{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);transition:border-color .15s ease}
+input:focus,select:focus{border-color:var(--brand)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.submit{width:100%;margin-top:16px;background:var(--brand);color:var(--on-brand);border:0;border-radius:6px;padding:13px;font:600 17px Hind,sans-serif;cursor:pointer;transition:filter .2s ease,transform .15s ease}
+.submit:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.msg{margin:10px 0 0;font-size:15px;min-height:22px;color:var(--mute)}
+section{padding:64px 0;background:var(--bg)}
+section.alt{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.ornament{display:flex;align-items:center;gap:10px;margin-bottom:14px;color:var(--gold)}
+.ornament span{height:1px;width:44px;background:var(--gold);opacity:.65}
+.lead{color:var(--mute);max-width:56ch;margin:0 0 32px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.feature{padding:16px 18px;border-left:3px solid var(--gold);background:var(--card);border-radius:0 8px 8px 0;margin-bottom:14px;box-shadow:0 2px 10px rgba(42,24,27,.05)}
+.feature:last-child{margin-bottom:0}
+.about h3{font-size:21px;margin-bottom:4px}
+.feature p{margin:0;color:var(--mute);font-size:15px}
+.room{max-width:640px;border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--card);border-radius:12px;padding:24px;box-shadow:0 4px 16px rgba(42,24,27,.06)}
+.room h3{font-size:21px;margin-bottom:4px}
+.room p{margin:0;color:var(--mute);font-size:15px}
+.room-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg-btn{border:1px solid var(--line);background:var(--field);color:var(--ink);border-radius:6px;padding:10px 12px;font:600 15px Hind,sans-serif;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+.seg-btn.active{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.room-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:6px}
+.room-cta{background:var(--brand);border:0;color:var(--on-brand);border-radius:6px;padding:10px 18px;font:600 15px Hind,sans-serif;cursor:pointer;white-space:nowrap;transition:filter .15s ease,transform .15s ease}
+.room-cta:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.book-note{margin:12px 0 0;padding:8px 12px;border-radius:6px;background:var(--soft);border:1px solid var(--line);font-size:14px;display:none;justify-content:space-between;align-items:center;gap:8px}
+.book-note.show{display:flex}
+.book-note a{color:var(--brand);font-weight:600;text-decoration:none}
+@media(max-width:600px){.room-grid{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.gal-item{position:relative;border:1px solid var(--line);background:var(--card);border-radius:10px;overflow:hidden;aspect-ratio:4/3;padding:0;text-align:left;font:inherit;color:inherit;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.gal-item.has-img{cursor:pointer}
+.gal-item.has-img:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.gal-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.gal-item.has-img:hover img{transform:scale(1.04)}
+.gal-cap{position:absolute;inset:auto 0 0;padding:24px 14px 10px;background:linear-gradient(transparent,rgba(18,10,12,.82));color:#fdf8f2;font-size:14px;font-weight:500}
+.gal-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:100%;padding:16px;text-align:center;color:var(--mute);border:1.5px dashed var(--line);border-radius:10px}
+.gal-empty b{color:var(--ink);font-family:Fraunces,Georgia,serif;font-size:18px}
+.gal-empty span{font-size:13px}
+.gal-more{margin-top:24px;display:flex;justify-content:center}
+.more-btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:var(--on-brand);text-decoration:none;padding:11px 24px;border-radius:8px;border:1px solid rgba(229,169,60,.45);font:600 16px Hind,sans-serif;transition:filter .2s ease,transform .15s ease}
+.more-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+#lightbox{position:fixed;inset:0;z-index:9998;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(12,6,8,.88);backdrop-filter:blur(6px)}
+#lightbox.open{display:flex}
+#lightbox img{max-width:min(960px,92vw);max-height:82vh;border-radius:10px;border:2px solid var(--gold);box-shadow:0 20px 60px rgba(0,0,0,.6);display:block}
+#lbCap{margin-top:10px;color:#fdf8f2;text-align:center;font-size:16px}
+#lbClose{position:absolute;top:18px;right:20px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:999px;width:40px;height:40px;font-size:22px;line-height:1;cursor:pointer}
+.ig-icon{width:20px;height:20px;flex:0 0 auto;display:block}
+.footer-ig{display:inline-flex;align-items:center;gap:8px;margin-top:8px;color:var(--gold);text-decoration:none;font-weight:600;font-size:15px}
+.footer-ig:hover{text-decoration:underline}
+.footer-map{display:inline-flex;align-items:center;gap:12px;margin-top:12px;padding:6px 12px 6px 6px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(229,169,60,.45);color:var(--gold);text-decoration:none;font-weight:600;font-size:14px;transition:background-color .15s ease,transform .15s ease}
+.footer-map:hover{background:rgba(255,255,255,.15);transform:translateY(-1px)}
+.footer-map img{width:150px;height:110px;object-fit:cover;border-radius:6px;display:block}
+.footer-title{display:block;font-family:Fraunces,serif;font-size:20px;margin-bottom:4px}
+footer{background:linear-gradient(155deg,var(--brand) 0%,var(--brand-deep) 100%);color:var(--on-brand);padding:40px 0;border-top:3px solid var(--gold)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+@media(max-width:800px){.hero,.about{grid-template-columns:1fr}.hero{padding:28px 0 48px}}
+body.intro-lock{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:radial-gradient(circle at 50% 42%,#571532 0%,#2b0717 62%,#16020b 100%);color:#fdf8f2;text-align:center;transition:opacity .75s ease,transform .85s cubic-bezier(.22,1,.36,1),filter .75s ease}
+#intro.is-done{opacity:0;transform:scale(1.04);filter:blur(4px);pointer-events:none}
+.ganesha-stage{position:relative;width:min(360px,76vw);aspect-ratio:464/470;display:grid;place-items:center;-webkit-mask-image:radial-gradient(ellipse 68% 68% at 50% 50%,#000 50%,transparent 96%);mask-image:radial-gradient(ellipse 68% 68% at 50% 50%,#000 50%,transparent 96%)}
+.ganesha-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#ganeshaFull{opacity:0;transition:opacity .65s ease}
+#intro.is-drawn #ganeshaFull{opacity:1}
+#intro.is-drawn #ganeshaSpark{opacity:0;transition:opacity .35s ease}
+#intro.is-fallback #ganeshaFull{opacity:1;animation:ganeshaReveal 1.8s cubic-bezier(.22,1,.36,1) both}
+@keyframes ganeshaReveal{from{clip-path:inset(0 0 100% 0);filter:brightness(1.25)}to{clip-path:inset(0 0 0 0);filter:brightness(1)}}
+.intro-title{margin-top:14px;opacity:0;transform:translateY(10px);transition:opacity .65s ease,transform .65s ease}
+#intro.is-drawn .intro-title{opacity:1;transform:translateY(0)}
+.intro-title span{display:block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e5a93c;margin-bottom:6px;font-weight:600}
+.intro-title b{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,4vw,32px);font-weight:700;color:#fdf8f2;letter-spacing:.01em}
+.skip-intro{position:absolute;top:max(18px,env(safe-area-inset-top,18px));right:18px;background:rgba(255,255,255,.08);color:#fdf8f2;border:1px solid rgba(229,169,60,.4);border-radius:999px;padding:6px 14px;font:500 13px Hind,sans-serif;cursor:pointer;transition:background-color .2s ease}
+.skip-intro:hover{background:rgba(229,169,60,.2)}
+.site-shell{opacity:0;transform:translateY(12px);transition:opacity .75s ease .12s,transform .8s cubic-bezier(.22,1,.36,1) .12s}
+body.site-open .site-shell{opacity:1;transform:translateY(0)}
+html.no-intro body.intro-lock{overflow:auto}
+html.no-intro #intro{display:none!important}
+html.no-intro .site-shell{opacity:1;transform:none;transition:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;transform:none!important;animation:none!important}}
+</style>
+<noscript><style>#intro{display:none}.site-shell{opacity:1;transform:none}</style></noscript>
+<script>if(location.search.indexOf("home=1")!==-1||location.hash==="#book"||(document.referrer&&document.referrer.indexOf("gallery.html")!==-1)){document.documentElement.classList.add("no-intro")}</script>
+</head>
+<body class="intro-lock">
+<div id="intro" role="dialog" aria-label="Welcome entrance">
+<button type="button" class="skip-intro" id="skipIntro">Skip</button>
+<div class="ganesha-stage">
+<canvas id="ganeshaFull" width="464" height="470" aria-label="Lord Ganesha"></canvas>
+<canvas id="ganeshaDraw" width="464" height="470" aria-hidden="true"></canvas>
+<canvas id="ganeshaSpark" width="464" height="470" aria-hidden="true"></canvas>
+</div>
+<div class="intro-title"><span>Shubh Aarambh</span><b>Lakshmi Srinivas Convention Hall</b></div>
+</div>
+<div class="site-shell">
+<header>
+<div class="wrap">
+<nav><b>Lakshmi Srinivas Convention Hall</b><div class="nav-actions"><a class="nav-link" href="#gallery">Gallery</a><a class="nav-link" href="#contact">Contact</a><button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle color theme">Dark</button><a class="btn" href="#book">Book now</a></div></nav>
+<div class="hero">
+<div>
+<div class="eyebrow">Weddings &bull; Receptions &bull; Family Functions</div>
+<h1>Your Celebration, Our Grand Space.</h1>
+<p>Book your event today!</p>
+<div class="facts">
+<div><strong>1200+</strong><span>Hall capacity</span></div>
+<div><strong>500+</strong><span>Guests at one lunch sitting</span></div>
+<div><strong>2 acres</strong><span>Parking space</span></div>
+<div><strong>5</strong><span>Rooms available</span></div>
+</div>
+</div>
+<div class="card" id="book">
+<h2>Request a booking</h2>
+<label for="what">What would you like to book?</label>
+<select id="what">
+<option>Main hall</option><option>Main hall + dining</option><option>Rooms only</option>
+</select>
+<div class="row">
+<div><label for="date">Event date</label><input id="date" type="date"></div>
+<div><label for="slot">Time</label><select id="slot"><option>Morning</option><option>Evening</option><option>Full day</option></select></div>
+</div>
+<div class="row">
+<div><label for="name">Your name</label><input id="name" autocomplete="name"></div>
+<div><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel"></div>
+</div>
+<div class="book-note" id="bookRoomsNote"><span id="bookRoomsText"></span><a href="#roomsSection">Edit</a></div>
+<button class="submit" type="button" id="send">Send booking request</button>
+<p class="msg" id="msg" role="status">Choose a date and enter your details. We confirm availability by phone.</p>
+</div>
+</div>
+</div>
+</header>
+
+<section id="gallery" class="alt">
+<div class="wrap">
+<div class="ornament" aria-hidden="true"><span></span>&#10022;<span></span></div>
+<h2>Gallery</h2>
+<p class="lead">A look at our convention hall, dining space, garden and campus.</p>
+<div class="gallery" id="galleryGrid"></div>
+<div class="gal-more"><a class="more-btn" href="gallery.html">More photos &rarr;</a></div>
+</div>
+</section>
+
+<section>
+<div class="wrap about">
+<div>
+<div class="ornament" aria-hidden="true"><span></span>&#10022;<span></span></div>
+<h2>What you get</h2>
+<p class="lead">Everything for the function is on one campus, so guests move easily from the ceremony to lunch to the garden.</p>
+</div>
+<div>
+<div class="feature"><h3>Main hall</h3><p>Seats and hosts 1200+ guests for ceremonies and receptions.</p></div>
+<div class="feature"><h3>Dining hall</h3><p>Serves lunch to 500+ people at once, so sittings stay short.</p></div>
+<div class="feature"><h3>Garden</h3><p>A peaceful open garden for photos, rituals and a break from the crowd.</p></div>
+<div class="feature"><h3>Parking</h3><p>Two acres of parking space for cars and buses.</p></div>
+</div>
+</div>
+</section>
+
+<section id="roomsSection" class="alt">
+<div class="wrap">
+<div class="ornament" aria-hidden="true"><span></span>&#10022;<span></span></div>
+<h2>Book rooms</h2>
+<p class="lead">For the family to get ready, rest or stay. Choose AC (up to 2 rooms) or Non-AC (up to 3 rooms).</p>
+<div class="room">
+<h3>Private Rooms (2 AC &bull; 3 Non-AC)</h3>
+<p>Choose your room type and count to include with your booking request.</p>
+<div class="room-grid">
+<div>
+<label>Room type</label>
+<div class="seg" id="roomTypeSeg" role="group" aria-label="Room type">
+<button type="button" class="seg-btn active" data-ac="AC">AC (2)</button>
+<button type="button" class="seg-btn" data-ac="Non-AC">Non-AC (3)</button>
+</div>
+</div>
+<div>
+<label for="roomCount">Number of rooms</label>
+<select id="roomCount">
+<option value="0">None (0 rooms)</option>
+<option value="1">1 Room</option>
+<option value="2">2 Rooms</option>
+</select>
+</div>
+</div>
+<div class="room-foot">
+<p id="roomSummary">No rooms selected yet.</p>
+<button type="button" class="room-cta" id="bookRoomBtn">Add rooms &amp; continue</button>
+</div>
+</div>
+</div>
+</section>
+
+<footer id="contact">
+<div class="wrap">
+<div><b class="footer-title">Lakshmi Srinivas Convention Hall</b>Main Road Tudur, Thirthahalli (T), Shivamogga (D)<br>577226<br><a class="footer-map" href="https://maps.app.goo.gl/7kySAEY1mzN2xYkv8" target="_blank" rel="noopener noreferrer"><img src="map-location.jpg" alt="Location map for Lakshmi Srinivas Convention Hall"><span>Open in Google Maps &rarr;</span></a></div>
+<div><b class="footer-title">Contact Us</b>Call: <a href="tel:+916364269473">+91 63642 69473</a> / <a href="tel:+919448749426">+91 94487 49426</a><br>Open daily for enquiries<br><a class="footer-ig" href="https://www.instagram.com/lakshmisrinivasconventionhall?knvt=NTQxaHJudXN5bXRy" target="_blank" rel="noopener noreferrer"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>@lakshmisrinivasconventionhall</span></a></div>
+</div>
+</footer>
+</div>
+
+<div id="lightbox" role="dialog" aria-label="Photo preview">
+<button type="button" id="lbClose" aria-label="Close preview">&times;</button>
+<div><img id="lbImg" alt=""><div id="lbCap"></div></div>
+</div>
+
+<script>
+(function(){
+  var intro=document.getElementById("intro"),skipBtn=document.getElementById("skipIntro");
+  if(document.documentElement.classList.contains("no-intro")){
+    document.body.classList.remove("intro-lock");
+    document.body.classList.add("site-open");
+    intro.style.display="none";
+    return;
+  }
+  var fullC=document.getElementById("ganeshaFull"),drawC=document.getElementById("ganeshaDraw"),sparkC=document.getElementById("ganeshaSpark");
+  var fullCtx=fullC.getContext("2d"),drawCtx=drawC.getContext("2d"),sparkCtx=sparkC.getContext("2d");
+  var W=464,H=470,finished=false,rafId=0,safety=0;
+
+  function finishIntro(){
+    if(finished)return;
+    finished=true;
+    clearTimeout(safety);
+    if(rafId)cancelAnimationFrame(rafId);
+    intro.classList.add("is-done");
+    document.body.classList.remove("intro-lock");
+    document.body.classList.add("site-open");
+    setTimeout(function(){intro.style.display="none"},900);
+  }
+  skipBtn.onclick=finishIntro;
+  safety=setTimeout(finishIntro,6000);
+
+  var img=new Image();
+  img.onload=function(){
+    fullCtx.drawImage(img,280,50,W,H,0,0,W,H);
+    if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion:reduce)").matches){
+      intro.classList.add("is-drawn");
+      setTimeout(finishIntro,500);
+      return;
+    }
+    var src;
+    try{src=fullCtx.getImageData(0,0,W,H).data}catch(e){
+      intro.classList.add("is-fallback","is-drawn");
+      setTimeout(finishIntro,2500);
+      return;
+    }
+    var N=W*H,gold=new Uint8Array(N),seen=new Uint8Array(N),q=new Int32Array(N);
+    for(var i=0;i<N;i++){
+      var o=i*4,r=src[o],g=src[o+1],b=src[o+2];
+      if(r>118&&g>72&&(r-b)>38&&(g-b)>18)gold[i]=1;
+    }
+    var comps=[];
+    for(var s=0;s<N;s++){
+      if(!gold[s]||seen[s])continue;
+      var head=0,tail=0,minY=H,topIdx=s;
+      q[tail++]=s;seen[s]=1;
+      while(head<tail){
+        var cur=q[head++],cx=cur%W,cy=(cur/W)|0;
+        if(cy<minY||(cy===minY&&cx<(topIdx%W))){minY=cy;topIdx=cur}
+        for(var dy=-1;dy<=1;dy++){
+          var ny=cy+dy;if(ny<0||ny>=H)continue;
+          for(var dx=-1;dx<=1;dx++){
+            if(!dx&&!dy)continue;
+            var nx=cx+dx;if(nx<0||nx>=W)continue;
+            var ni=ny*W+nx;
+            if(gold[ni]&&!seen[ni]){seen[ni]=1;q[tail++]=ni}
+          }
+        }
+      }
+      if(tail>=20)comps.push({minY:minY,topIdx:topIdx,len:tail});
+    }
+    comps.sort(function(a,b){return a.minY-b.minY});
+    seen.fill(0);
+    var order=new Int32Array(N),total=0;
+    for(var c=0;c<comps.length;c++){
+      var st=comps[c].topIdx,h=0,t=0;
+      q[t++]=st;seen[st]=1;
+      while(h<t){
+        var p=q[h++],px=p%W,py=(p/W)|0;
+        order[total++]=p;
+        for(var ay=-1;ay<=1;ay++){
+          var yy=py+ay;if(yy<0||yy>=H)continue;
+          for(var ax=-1;ax<=1;ax++){
+            if(!ax&&!ay)continue;
+            var xx=px+ax;if(xx<0||xx>=W)continue;
+            var np=yy*W+xx;
+            if(gold[np]&&!seen[np]){seen[np]=1;q[t++]=np}
+          }
+        }
+      }
+    }
+    if(!total){intro.classList.add("is-fallback","is-drawn");setTimeout(finishIntro,2200);return}
+    var outImg=drawCtx.createImageData(W,H),out=outImg.data,copied=new Uint8Array(N);
+    function putPx(idx){
+      if(copied[idx])return;
+      copied[idx]=1;
+      var o=idx*4;
+      out[o]=src[o];out[o+1]=src[o+1];out[o+2]=src[o+2];out[o+3]=255;
+    }
+    var drawn=0,dur=2300,t0=0;
+    function step(ts){
+      if(finished)return;
+      if(!t0)t0=ts;
+      var p=Math.min(1,(ts-t0)/dur);
+      var eased=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+      var target=Math.floor(eased*total);
+      while(drawn<target){
+        var idx=order[drawn++],x=idx%W,y=(idx/W)|0;
+        putPx(idx);
+        var nbs=[x>0?idx-1:-1,x+1<W?idx+1:-1,y>0?idx-W:-1,y+1<H?idx+W:-1];
+        for(var k=0;k<4;k++){
+          var nb=nbs[k];
+          if(nb>=0&&!copied[nb]){
+            var no=nb*4;
+            if(src[no]>85&&(src[no]-src[no+2])>15)putPx(nb);
+          }
+        }
+      }
+      drawCtx.putImageData(outImg,0,0);
+      sparkCtx.clearRect(0,0,W,H);
+      if(drawn>0&&p<1){
+        var tip=order[drawn-1],tx=tip%W,ty=(tip/W)|0;
+        var grad=sparkCtx.createRadialGradient(tx,ty,0,tx,ty,14);
+        grad.addColorStop(0,"rgba(255,245,200,.95)");
+        grad.addColorStop(.35,"rgba(229,169,60,.65)");
+        grad.addColorStop(1,"rgba(229,169,60,0)");
+        sparkCtx.fillStyle=grad;
+        sparkCtx.beginPath();sparkCtx.arc(tx,ty,14,0,Math.PI*2);sparkCtx.fill();
+      }
+      if(p<1){rafId=requestAnimationFrame(step)}
+      else{
+        sparkCtx.clearRect(0,0,W,H);
+        intro.classList.add("is-drawn");
+        setTimeout(finishIntro,1050);
+      }
+    }
+    rafId=requestAnimationFrame(step);
+  };
+  img.onerror=finishIntro;
+  img.src="ganesha.jpg";
+})();
+
+// Owner: replace with your WhatsApp number (country code, no + or spaces)
+var OWNER_WHATSAPP="916364269473";
+var M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var dateInput=document.getElementById("date");
+(function(){
+  var d=new Date(),m=String(d.getMonth()+1),day=String(d.getDate());
+  if(m.length<2)m="0"+m;
+  if(day.length<2)day="0"+day;
+  dateInput.min=d.getFullYear()+"-"+m+"-"+day;
+})();
+
+(function(){
+  var btn=document.getElementById("themeBtn"),root=document.documentElement;
+  function isDark(){
+    var t=root.getAttribute("data-theme");
+    return t?t==="dark":window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches;
+  }
+  function sync(){btn.textContent=isDark()?"Light":"Dark"}
+  try{var saved=localStorage.getItem("lsh_theme");if(saved==="light"||saved==="dark")root.setAttribute("data-theme",saved)}catch(e){}
+  sync();
+  btn.onclick=function(){
+    var next=isDark()?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("lsh_theme",next)}catch(e){}
+    sync();
+  };
+})();
+
+var roomCountEl=document.getElementById("roomCount"),roomTypeSeg=document.getElementById("roomTypeSeg"),roomSummary=document.getElementById("roomSummary");
+var bookRoomsNote=document.getElementById("bookRoomsNote"),bookRoomsText=document.getElementById("bookRoomsText");
+var roomType="AC",ROOM_LIMITS={"AC":2,"Non-AC":3};
+function rebuildRoomOptions(){
+  var max=ROOM_LIMITS[roomType];
+  var cur=Math.min(parseInt(roomCountEl.value,10)||0,max);
+  roomCountEl.innerHTML='<option value="0">None (0 rooms)</option>';
+  for(var i=1;i<=max;i++){
+    var opt=document.createElement("option");
+    opt.value=String(i);
+    opt.textContent=i+(i===1?" Room":" Rooms");
+    roomCountEl.appendChild(opt);
+  }
+  roomCountEl.value=String(cur);
+}
+function syncRooms(){
+  var max=ROOM_LIMITS[roomType];
+  var n=Math.min(parseInt(roomCountEl.value,10)||0,max);
+  roomCountEl.value=String(n);
+  if(n>0){
+    var txt=n+(n===1?" Room (":" Rooms (")+roomType+")";
+    roomSummary.textContent="Selected: "+txt+" • Max "+max+" "+roomType;
+    bookRoomsText.textContent="Rooms included: "+txt;
+    bookRoomsNote.classList.add("show");
+  }else{
+    roomSummary.textContent="No rooms selected yet (up to "+max+" "+roomType+" available).";
+    bookRoomsNote.classList.remove("show");
+  }
+}
+rebuildRoomOptions();
+syncRooms();
+roomCountEl.onchange=syncRooms;
+roomTypeSeg.addEventListener("click",function(e){
+  var ac=e.target.getAttribute("data-ac");
+  if(!ac)return;
+  roomType=ac;
+  roomTypeSeg.querySelectorAll(".seg-btn").forEach(function(b){b.classList.toggle("active",b.getAttribute("data-ac")===ac)});
+  rebuildRoomOptions();
+  syncRooms();
+});
+document.getElementById("bookRoomBtn").onclick=function(){
+  if(roomCountEl.value==="0"){roomCountEl.value="1";syncRooms();}
+  document.getElementById("book").scrollIntoView();
+};
+
+document.getElementById("send").onclick=function(){
+  var msg=document.getElementById("msg");
+  var dv=dateInput.value,name=document.getElementById("name").value.trim(),phone=document.getElementById("phone").value.trim();
+  var what=document.getElementById("what").value,rc=parseInt(roomCountEl.value,10)||0;
+  if(what==="Rooms only"&&rc===0){msg.textContent="Select at least 1 room in the Book rooms section below.";return}
+  if(!dv){msg.textContent="Pick an event date first.";return}
+  if(!name||!phone){msg.textContent="Enter your name and phone number so we can call you back.";return}
+  var p=dv.split("-");
+  var formattedDate=parseInt(p[2],10)+" "+M[parseInt(p[1],10)-1]+" "+p[0];
+  var t="Booking request for Lakshmi Srinivas Convention Hall%0A"+
+    "Name: "+encodeURIComponent(name)+"%0APhone: "+encodeURIComponent(phone)+
+    "%0ABooking: "+encodeURIComponent(what)+
+    (rc>0?"%0ARooms: "+encodeURIComponent(rc+(rc===1?" Room (":" Rooms (")+roomType+")"):"")+
+    "%0ADate: "+encodeURIComponent(formattedDate)+
+    "%0ATime: "+encodeURIComponent(document.getElementById("slot").value);
+  msg.textContent="Opening WhatsApp to send your request.";
+  window.open("https://wa.me/"+OWNER_WHATSAPP+"?text="+t,"_blank");
+};
+
+// Add your convention hall photos here (alongside index.html)
+var GALLERY_PHOTOS=[
+  {src:"hall-bg.jpg",title:"Convention Hall Entrance"},
+  {src:"main-hall.jpg",title:"Main Hall"},
+  {src:"dining-hall.jpg",title:"Dining Hall"},
+  {src:"parking.jpg",title:"Parking"}
+];
+(function(){
+  var grid=document.getElementById("galleryGrid");
+  var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),lbClose=document.getElementById("lbClose");
+  function closeLb(){lb.classList.remove("open");lbImg.src=""}
+  lbClose.onclick=closeLb;
+  lb.onclick=function(e){if(e.target===lb)closeLb()};
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&lb.classList.contains("open"))closeLb()});
+  GALLERY_PHOTOS.forEach(function(item){
+    if(item.src){
+      var b=document.createElement("button");
+      b.type="button";b.className="gal-item has-img";
+      b.innerHTML="<img src=\""+item.src+"\" alt=\""+item.title+"\" loading=\"lazy\"><div class=\"gal-cap\">"+item.title+"</div>";
+      b.onclick=function(){lbImg.src=item.src;lbImg.alt=item.title;lbCap.textContent=item.title;lb.classList.add("open")};
+      grid.appendChild(b);
+    }else{
+      var d=document.createElement("div");
+      d.className="gal-item";
+      d.innerHTML="<div class=\"gal-empty\"><b>"+item.title+"</b><span>Add photo in photos/</span></div>";
+      grid.appendChild(d);
+    }
+  });
+})();
+</script>
+</body>
+</html>
